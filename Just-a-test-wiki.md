@@ -1,0 +1,1 @@
+This is just a test wiki to be able to demo (and test) the wiki extraction.
